@@ -5,6 +5,7 @@
     * basic.html [wiki](https://github.com/ryutaro1234/daw-world/wiki/basic)
     * bass.html
     * brasses.html
+    * composition.html [Wiki](https://github.com/ryutaro1234/daw-world/wiki/composition)
     * drums.html
     * grand-piano.html
     * guitar.html
