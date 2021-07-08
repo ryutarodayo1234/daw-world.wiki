@@ -9,15 +9,27 @@ Welcome to the daw-world wiki!
 * [カラー](https://github.com/ryutaro1234/daw-world/wiki/color)
 
 
-## 参考文献
+
+## 参考
+
+### Webサイト
 * [sleepfreaks](https://sleepfreaks-dtm.com)
     * [音楽理論 初級編](https://sleepfreaks-dtm.com/category/music-theory-beginner/)
 
 * [シユウの作曲・DTM講座](https://www.youtube.com/c/シユウの作曲-DTM講座)
 * [カンタン・オーケストレーション](http://blog.livedoor.jp/easy_orch/)
-* [WEB色見本](https://www.colordic.org)
+
+### 書籍
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
 * [実践コード・ワーク 完全版 アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
+
+## 技術参考
+
+* [OpenSquareJP WebDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?WebDesign)
+    * [ナビゲーションデザイン](https://design.kyusan-u.ac.jp/OpenSquareJP/?NavigationDesign)
+
+* [WEB色見本](https://www.colordic.org)
+
 
 
 ## 関連サイト
