@@ -1,4 +1,4 @@
-[Home](https://github.com/ryutaro1234/daw-world/wiki/home)
+[ホーム](https://github.com/ryutaro1234/daw-world/wiki/home)
 
 [サイトマップ](https://github.com/ryutaro1234/daw-world/wiki/sitemap)
 
