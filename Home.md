@@ -28,7 +28,7 @@ Welcome to the daw-world wiki!
 * [OpenSquareJP WebDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?WebDesign)
     * [NavigationDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?NavigationDesign)
 
-* [WEB色見本](https://www.colordic.org)
+* [WEB色見本　HTMLカラーコード](https://www.colordic.org)
 
 
 
