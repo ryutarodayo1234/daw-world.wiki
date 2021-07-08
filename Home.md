@@ -11,6 +11,8 @@ Welcome to the daw-world wiki!
 
 ## 参考サイト
 * [sleepfreaks](https://sleepfreaks-dtm.com/)
+* [シユウの作曲・DTM講座](https://www.youtube.com/c/シユウの作曲-DTM講座)
+* [WEB色見本](https://www.colordic.org)
 
 
 ## 関連サイト
