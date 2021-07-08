@@ -14,7 +14,7 @@
     * リズム
 
 
-## 作曲
+## [作曲](https://github.com/ryutaro1234/daw-world/wiki/composition)
 * メロディ
     * 緊張と緩和
     * 2音でメロディ生成
