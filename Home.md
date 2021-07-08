@@ -14,8 +14,8 @@ Welcome to the daw-world wiki!
 * [シユウの作曲・DTM講座](https://www.youtube.com/c/シユウの作曲-DTM講座)
 * [カンタン・オーケストレーション](http://blog.livedoor.jp/easy_orch/)
 * [WEB色見本](https://www.colordic.org)
-* [実践コード・ワーク 完全版　理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
-* [実践コード・ワーク 完全版　アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
+* [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
+* [実践コード・ワーク 完全版 アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
 
 
 ## 関連サイト
