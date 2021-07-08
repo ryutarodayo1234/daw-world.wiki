@@ -14,3 +14,4 @@
     * 初音ミク色 ***#7affbc***
     * 水色 ***#7affff***
     * 黄 ***#ffff7a***
+        *[WEB色見本 ビビッドカラー](https://www.colordic.org/v)の一番下の段を使用
