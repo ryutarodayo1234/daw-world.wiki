@@ -1,5 +1,5 @@
 Welcome to the daw-world wiki!
 
-サイトマップ
+[サイトマップ](https://github.com/ryutaro1234/daw-world/wiki/sitemap)
 
-コンテンツ
+[コンテンツ](https://github.com/ryutaro1234/daw-world/wiki/contents)
