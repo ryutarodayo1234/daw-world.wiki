@@ -4,4 +4,6 @@ Welcome to the daw-world wiki!
 
 [コンテンツ](https://github.com/ryutaro1234/daw-world/wiki/contents)
 
+***
+
 [制作過程](https://github.com/ryutaro1234/graduation-artwork.zotan2021/wiki)
