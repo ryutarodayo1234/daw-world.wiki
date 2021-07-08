@@ -23,10 +23,10 @@ Welcome to the daw-world wiki!
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
 * [実践コード・ワーク 完全版 アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
 
-## 技術参考
+### 技術
 
 * [OpenSquareJP WebDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?WebDesign)
-    * [ナビゲーションデザイン](https://design.kyusan-u.ac.jp/OpenSquareJP/?NavigationDesign)
+    * [NavigationDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?NavigationDesign)
 
 * [WEB色見本](https://www.colordic.org)
 
