@@ -2,7 +2,7 @@
 
 * about.html
 * contents
-    * basic.html
+    * basic.html [wiki](https://github.com/ryutaro1234/daw-world/wiki/basic)
     * bass.html
     * brasses.html
     * drums.html
