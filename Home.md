@@ -10,7 +10,9 @@ Welcome to the daw-world wiki!
 
 
 ## 参考文献
-* [sleepfreaks 音楽理論 初級編](https://sleepfreaks-dtm.com/category/music-theory-beginner/)
+* [sleepfreaks](https://sleepfreaks-dtm.com)
+    * [音楽理論 初級編](https://sleepfreaks-dtm.com/category/music-theory-beginner/)
+
 * [シユウの作曲・DTM講座](https://www.youtube.com/c/シユウの作曲-DTM講座)
 * [カンタン・オーケストレーション](http://blog.livedoor.jp/easy_orch/)
 * [WEB色見本](https://www.colordic.org)
