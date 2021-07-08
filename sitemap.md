@@ -1,22 +1,6 @@
 ## サイトマップ
 
-* index.html
 * about.html
-* search.html
-
-* images
-    * sample.jpg
-    * sample.svg
-
-* css
-    * fade.css
-    * hamburger.css
-    * style.css
-
-* js
-    * fade.js
-    * hamburger.js
-
 * contents
     * basic.html
     * bass.html
@@ -27,3 +11,19 @@
     * mixing.html
     * mastering.html
     * strings.html
+
+* css
+    * fade.css
+    * hamburger.css
+    * style.css
+
+* images
+    * sample.jpg
+    * sample.svg
+
+* index.html
+* js
+    * fade.js
+    * hamburger.js
+
+* search.html
