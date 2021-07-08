@@ -1,5 +1,3 @@
-[Home](https://github.com/ryutaro1234/daw-world/wiki/home)
+[Portfolio Site](https://ryutaro1234.github.io/portfolio/)
 
-[サイトマップ](https://github.com/ryutaro1234/daw-world/wiki/sitemap)
-
-[コンテンツ](https://github.com/ryutaro1234/daw-world/wiki/contents)
+Mail:ryutarochang1234*icloud.com *→@
