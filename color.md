@@ -14,8 +14,12 @@
     * ビビッド黄緑 ***#7aff7a***
     * 初音ミク色 ***#7affbc***
     * 水色 ***#7affff***
-    * [青](https://www.colordic.org/colorsample/6184) ***#4c4cff***
+
     * [薄青](https://www.colordic.org/colorsample/6293) ***#7abcff***
+
+    * [青](https://www.colordic.org/colorsample/6184) ***#4c4cff***
+        * linear-gradient(to right, #4c4cff 0%, #7affff 100%);
+
     * 紫 ***#bc7aff***
     * ピンク ***#ff7aff***
     * ワイン ***#ff7abc***
