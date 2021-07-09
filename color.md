@@ -13,9 +13,9 @@
     * ビビッド黄緑 ***#7aff7a***
     * 初音ミク色 ***#7affbc***
     * 水色 ***#7affff***
-    * 青 ***#7a7aff***
+    * [青](https://www.colordic.org/colorsample/6184) ***#4c4cff***
     * 紫 ***#bc7aff***
     * ピンク ***#ff7aff***
     * ワイン ***#ff7abc***
     * 赤 ***#ff7a7a***
-        * [WEB色見本 ビビッドカラー](https://www.colordic.org/v)の一番下の段を使用
+        * [WEB色見本 ビビッドカラー](https://www.colordic.org/v)
