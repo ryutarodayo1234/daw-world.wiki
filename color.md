@@ -1,7 +1,7 @@
 ## カラー
 
 * メインカラー
-    * 白色 ***#ffffff***
+    * [白色](https://www.colordic.org/colorsample/ffffff) ***#ffffff***
 
 * サブカラー
     * [グレー](https://www.colordic.org/colorsample/333333) ***#333333***
