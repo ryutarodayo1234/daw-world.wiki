@@ -23,4 +23,4 @@ Welcome to the daw-world wiki!
 
 ### 技術
 * [OpenSquareJP WebDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?WebDesign)
-* [WEB色見本　HTMLカラーコード](https://www.colordic.org)
+* [WEB色見本 HTMLカラーコード](https://www.colordic.org)
