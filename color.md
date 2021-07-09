@@ -5,7 +5,7 @@
 
 * サブカラー
     * [グレー](https://www.colordic.org/colorsample/333333) ***#333333***
-    * linear-gradient(to right, #333333 0%, #ffffff 100%);
+        * linear-gradient(to right, #333333 0%, #ffffff 100%);
 
 * アクセントカラー
     * オレンジ ***#ffbc7a***
