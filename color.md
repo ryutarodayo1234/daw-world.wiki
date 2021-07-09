@@ -15,6 +15,7 @@
     * 初音ミク色 ***#7affbc***
     * 水色 ***#7affff***
     * [青](https://www.colordic.org/colorsample/6184) ***#4c4cff***
+    * [薄青](https://www.colordic.org/colorsample/6293) *** #7abcff***
     * 紫 ***#bc7aff***
     * ピンク ***#ff7aff***
     * ワイン ***#ff7abc***
