@@ -25,6 +25,3 @@ SVGを作成できるツールがある場合は、まずそれを使って図�
 ### Parallax
 * [parallax.js](http://pixelcog.github.io/parallax.js/)
     * [OpenSquareJP - Parallax](https://design.kyusan-u.ac.jp/OpenSquareJP/?jQuery/Parallax)←[parallax.js](http://pixelcog.github.io/parallax.js/)の解説
-
-## main-image
-[画像の上におしゃれに文字やボタンをのせる方法（CSS）](https://saruwakakun.com/html-css/reference/image-text)
