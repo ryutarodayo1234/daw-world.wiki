@@ -22,7 +22,7 @@
     * sample.jpg
     * sample.svg
 
-* index.html
+* index.html [wiki](https://github.com/ryutaro1234/daw-world/wiki/index)
 * js
     * fade.js
     * hamburger.js
