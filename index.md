@@ -27,3 +27,5 @@
 > 直接タグで記述することで、CSS のマウスホバーや、JavaScriptによる直接操作が可能になります。
 > SVGを作成できるツールがある場合は、まずそれを使って図形を描画し、.svg形式で保存します。.svg はテキストファイルなので、これをテキストエディタで開くとソースコードが見えます。<svg> 〜 </svg> の部分（実質全部）をそのままHTMLにコピー&ペーストで表示できます。
 
+### [vivus.js](http://maxwellito.github.io/vivus/)
+* [GitHub](https://github.com/maxwellito/vivus)
