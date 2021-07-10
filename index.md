@@ -22,7 +22,7 @@ SVGを作成できるツールがある場合は、まずそれを使って図�
 * [vivus.js](http://maxwellito.github.io/vivus/)
     * [GitHub](https://github.com/maxwellito/vivus)←解説
     * [Vivus Instant](https://maxwellito.github.io/vivus-instant/)
-    * [Vivus.jsで絵描き風のSVGアニメーションをする](https://www.evoworx.co.jp/blog/animating-svg-with-vivus-js/)
+        * [Vivus.jsで絵描き風のSVGアニメーションをする](https://www.evoworx.co.jp/blog/animating-svg-with-vivus-js/)
 
 ### Parallax
 * [parallax.js](http://pixelcog.github.io/parallax.js/)
