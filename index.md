@@ -21,6 +21,7 @@ SVGを作成できるツールがある場合は、まずそれを使って図�
 ### アニメーション用jsプラグイン
 * [vivus.js](http://maxwellito.github.io/vivus/)
     * [GitHub](https://github.com/maxwellito/vivus)←解説
+    * [Vivus Instant](https://maxwellito.github.io/vivus-instant/)
 
 ### Parallax
 * [parallax.js](http://pixelcog.github.io/parallax.js/)
