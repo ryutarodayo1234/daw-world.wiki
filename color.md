@@ -5,7 +5,7 @@
 
 * サブカラー
     * [グレー](https://www.colordic.org/colorsample/333333) ***#333333***
-        * linear-gradient(to right, #333333 0%, #ffffff 100%);
+`linear-gradient(to right, #333333 0%, #ffffff 100%);`
 
 * アクセントカラー
     * オレンジ ***#ffbc7a***
@@ -18,7 +18,7 @@
     * [薄青](https://www.colordic.org/colorsample/6293) ***#7abcff***
 
     * [青](https://www.colordic.org/colorsample/6184) ***#4c4cff***
-        * linear-gradient(to right, #4c4cff 0%, #7affff 100%);
+`linear-gradient(to right, #4c4cff 0%, #7affff 100%);`
 
     * 紫 ***#bc7aff***
     * ピンク ***#ff7aff***
