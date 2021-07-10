@@ -13,4 +13,4 @@
 
 ### Parallax
 * [parallax.js](http://pixelcog.github.io/parallax.js/)
-    * [OpenSquareJP - Parallax](https://design.kyusan-u.ac.jp/OpenSquareJP/?jQuery/Parallax)←[parallax.js](http://pixelcog.github.io/parallax.js/)の解説
+    * [OpenSquareJP - Parallax](https://design.kyusan-u.ac.jp/OpenSquareJP/?jQuery/Parallax)
