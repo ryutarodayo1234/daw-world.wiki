@@ -2,10 +2,10 @@
 
 * about.html
 * contents
-    * [basic.html](https://github.com/ryutaro1234/daw-world/wiki/basic)
+    * basic.html[wiki](https://github.com/ryutaro1234/daw-world/wiki/basic)
     * bass.html
     * brasses.html
-    * [composition.html](https://github.com/ryutaro1234/daw-world/wiki/composition)
+    * composition.html[wiki](https://github.com/ryutaro1234/daw-world/wiki/composition)
     * drums.html
     * grand-piano.html
     * guitar.html
@@ -22,7 +22,8 @@
     * sample.jpg
     * sample.svg
 
-* [index.html](https://github.com/ryutaro1234/daw-world/wiki/index)
+* index.html[wiki](https://github.com/ryutaro1234/daw-world/wiki/index)
+
 * js
     * fade.js
     * hamburger.js
