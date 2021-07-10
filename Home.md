@@ -14,8 +14,10 @@ Welcome to the daw-world wiki!
 
 ### Webサイト
 * [sleepfreaks](https://sleepfreaks-dtm.com)
-* [シユウの作曲・DTM講座](https://www.youtube.com/c/シユウの作曲-DTM講座)
 * [カンタン・オーケストレーション](http://blog.livedoor.jp/easy_orch/)
+* YouTube
+    * [誰でもわかるコード進行・音楽理論講座](https://youtube.com/playlist?list=PLeHRa-xAEiYRpSdsxpdmr9SQqEw5jw-jX)
+    * [シユウの作曲・DTM講座](https://www.youtube.com/c/シユウの作曲-DTM講座)
 * [OpenSquareJP WebDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?WebDesign)
 * [WEB色見本 HTMLカラーコード](https://www.colordic.org)
 
