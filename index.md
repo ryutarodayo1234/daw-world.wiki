@@ -29,4 +29,4 @@
 
 ### アニメーション用jsプラグイン
 * [vivus.js](http://maxwellito.github.io/vivus/)
-    * [GitHub](https://github.com/maxwellito/vivus)
+    * [GitHub](https://github.com/maxwellito/vivus)←解説
