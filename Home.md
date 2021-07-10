@@ -23,6 +23,7 @@ Welcome to the daw-world wiki!
 * Web技術
     * [OpenSquareJP WebDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?WebDesign)
     * [WEB色見本 HTMLカラーコード](https://www.colordic.org)
+    * [2021年に流行るWebデザインまとめ](https://webdesign-trends.net/entry/12178)
 
 ### 書籍
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
