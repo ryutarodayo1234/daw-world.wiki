@@ -1,11 +1,11 @@
 ## color
-* メインカラー
+* main
     * [white](https://www.colordic.org/colorsample/ffffff) `#ffffff`
 
-* サブカラー
+* sub
     * [gray](https://www.colordic.org/colorsample/333333) `#333333`
 
-* アクセントカラー
+* accent
     * [orange](https://www.colordic.org/colorsample/ffbc7a) `#ffbc7a`
     * [light yellow](https://www.colordic.org/colorsample/ffff7a) `#ffff7a`
     * [light green](https://www.colordic.org/colorsample/bcff7a) `#bcff7a`
