@@ -4,7 +4,7 @@
     * [白色](https://www.colordic.org/colorsample/ffffff) ***#ffffff***
 
 * サブカラー
-    * [グレー](https://www.colordic.org/colorsample/333333) ***#333333*** `linear-gradient(to right, #333333 0%, #ffffff 100%);`
+    * [グレー](https://www.colordic.org/colorsample/333333) ***#333333***
 
 * アクセントカラー
     * オレンジ ***#ffbc7a***
@@ -13,11 +13,8 @@
     * ビビッド黄緑 ***#7aff7a***
     * 初音ミク色 ***#7affbc***
     * 水色 ***#7affff***
-
     * [薄青](https://www.colordic.org/colorsample/6293) ***#7abcff***
-
-    * [青](https://www.colordic.org/colorsample/6184) ***#4c4cff*** `linear-gradient(to right, #4c4cff 0%, #7affff 100%);`
-
+    * [青](https://www.colordic.org/colorsample/6184) ***#4c4cff***
     * 紫 ***#bc7aff***
     * ピンク ***#ff7aff***
     * ワイン ***#ff7abc***
