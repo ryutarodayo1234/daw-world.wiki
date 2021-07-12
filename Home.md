@@ -20,6 +20,7 @@ Welcome to the daw-world wiki!
     * [Music](https://design.kyusan-u.ac.jp/OpenSquareJP/?Music)
 
 * [WEB色見本 HTMLカラーコード](https://www.colordic.org)
+* [TAG index](https://www.tagindex.com)
 
 * YouTube
     * [誰でもわかるコード進行・音楽理論講座](https://youtube.com/playlist?list=PLeHRa-xAEiYRpSdsxpdmr9SQqEw5jw-jX)
