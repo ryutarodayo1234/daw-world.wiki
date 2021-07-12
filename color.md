@@ -18,7 +18,9 @@
     * [light pink](https://www.colordic.org/colorsample/ff7aff) ***#ff7aff***
     * [pink](https://www.colordic.org/colorsample/ff7abc) ***#ff7abc***
     * [light red](https://www.colordic.org/colorsample/ff7a7a) ***#ff7a7a***
-        * [WEB色見本 ビビッドカラー](https://www.colordic.org/v)
+
+### 参考
+* [WEB色見本](https://www.colordic.org/)
 
 ## box-shadow
 * 黒 `box-shadow: 2px 2px 4px rgba(0,0,0,.2);`
