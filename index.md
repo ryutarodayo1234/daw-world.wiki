@@ -12,5 +12,6 @@
         * [Vivus.jsで絵描き風のSVGアニメーションをする](https://www.evoworx.co.jp/blog/animating-svg-with-vivus-js/)
 
 ### Parallax
-* [parallax.js](http://pixelcog.github.io/parallax.js/)
-    * [OpenSquareJP - Parallax](https://design.kyusan-u.ac.jp/OpenSquareJP/?jQuery/Parallax)
+* [Rellax.js](https://github.com/dixonandmoe/rellax)
+    * [DEMO Site](https://dixonandmoe.com/rellax/)
+        * [【パララックスとは？】 Rellax.jsの使い方！](https://paralux.co.jp/blog/143)
