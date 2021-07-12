@@ -1,24 +1,23 @@
-## カラー
-
+## color
 * メインカラー
-    * [白色](https://www.colordic.org/colorsample/ffffff) ***#ffffff***
+    * [white](https://www.colordic.org/colorsample/ffffff) ***#ffffff***
 
 * サブカラー
-    * [グレー](https://www.colordic.org/colorsample/333333) ***#333333***
+    * [gray](https://www.colordic.org/colorsample/333333) ***#333333***
 
 * アクセントカラー
-    * オレンジ ***#ffbc7a***
-    * 黄色 ***#ffff7a***
-    * パステル黄緑 ***#bcff7a***
-    * ビビッド黄緑 ***#7aff7a***
-    * 初音ミク色 ***#7affbc***
-    * 水色 ***#7affff***
-    * [薄青](https://www.colordic.org/colorsample/6293) ***#7abcff***
-    * [青](https://www.colordic.org/colorsample/6184) ***#4c4cff***
-    * 紫 ***#bc7aff***
-    * ピンク ***#ff7aff***
-    * ワイン ***#ff7abc***
-    * 赤 ***#ff7a7a***
+    * [orange](https://www.colordic.org/colorsample/ffbc7a) ***#ffbc7a***
+    * [light yellow](https://www.colordic.org/colorsample/ffff7a) ***#ffff7a***
+    * [light green](https://www.colordic.org/colorsample/bcff7a) ***#bcff7a***
+    * [vivid green](https://www.colordic.org/colorsample/7aff7a) ***#7aff7a***
+    * [vivid green](https://www.colordic.org/colorsample/6295) ***#7affbc***
+    * [light blue](https://www.colordic.org/colorsample/7affff) ***#7affff***
+    * [vivid blue](https://www.colordic.org/colorsample/6293) ***#7abcff***
+    * [blue](https://www.colordic.org/colorsample/6184) ***#4c4cff***
+    * [purple](https://www.colordic.org/colorsample/bc7aff) ***#bc7aff***
+    * [light pink](https://www.colordic.org/colorsample/ff7aff) ***#ff7aff***
+    * [pink](https://www.colordic.org/colorsample/ff7abc) ***#ff7abc***
+    * [light red](https://www.colordic.org/colorsample/ff7a7a) ***#ff7a7a***
         * [WEB色見本 ビビッドカラー](https://www.colordic.org/v)
 
 ## box-shadow
