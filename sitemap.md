@@ -29,7 +29,7 @@
     * sample.svg
 
 * index.html
-        * [wiki](https://github.com/ryutaro1234/daw-world/wiki/index)
+    * [wiki](https://github.com/ryutaro1234/daw-world/wiki/index)
 
 * js
     * fade.js
