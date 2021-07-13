@@ -19,6 +19,8 @@
     * [pink](https://www.colordic.org/colorsample/ff7abc) `#ff7abc`
     * [light red](https://www.colordic.org/colorsample/ff7a7a) `#ff7a7a`
 
+* [flash](https://www.colordic.org/colorsample/7010)
+
 ### 参考
 * [WEB色見本](https://www.colordic.org/)
 
