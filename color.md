@@ -25,4 +25,4 @@
 * [WEB色見本](https://www.colordic.org/)
 
 ## box-shadow
-* black `box-shadow: 2px 2px 4px rgba(0,0,0,.2);`
+* black `box-shadow: 4px 4px 3px rgba(0,0,0,.2);`
