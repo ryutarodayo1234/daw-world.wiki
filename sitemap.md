@@ -16,6 +16,7 @@
 *contents.html
 
 * css
+    * sanitize.css [wiki](https://github.com/ryutaro1234/daw-world/wiki/reset-css)
     * basic.css
     * fade.css [wiki](https://github.com/ryutaro1234/daw-world/wiki/fade)
     * hamburger.css [wiki](https://github.com/ryutaro1234/daw-world/wiki/hamburger)
