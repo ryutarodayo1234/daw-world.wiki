@@ -11,12 +11,12 @@
     * [Vivus Instant](https://maxwellito.github.io/vivus-instant/)
         * [Vivus.jsで絵描き風のSVGアニメーションをする](https://www.evoworx.co.jp/blog/animating-svg-with-vivus-js/)
 
-### Parallax
+## Parallax
 * [Rellax.js](https://github.com/dixonandmoe/rellax)
     * [DEMO Site](https://dixonandmoe.com/rellax/)
         * [【パララックスとは？】 Rellax.jsの使い方！](https://paralux.co.jp/blog/143)
 
-### Scrabble Animation
+## Scrabble Animation
 * [ScrollTrigger](https://greensock.com/scrolltrigger/)
     * [GSAPのスクロールアニメーションライブラリ「ScrollTrigger」入門
 ](https://qiita.com/k_watanabe_51/items/264542b564187d95a3e4)
