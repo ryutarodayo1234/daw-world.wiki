@@ -6,8 +6,8 @@
 > * PC：1,025px`min-width : 1025px`
 
 ## SVGアニメーション
-* [vivus.js](http://maxwellito.github.io/vivus/)
-    * [GitHub](https://github.com/maxwellito/vivus)←解説
+* [vivus.js](https://github.com/maxwellito/vivus)
+    * [DEMO Site](http://maxwellito.github.io/vivus/)
     * [Vivus Instant](https://maxwellito.github.io/vivus-instant/)
         * [Vivus.jsで絵描き風のSVGアニメーションをする](https://www.evoworx.co.jp/blog/animating-svg-with-vivus-js/)
 
