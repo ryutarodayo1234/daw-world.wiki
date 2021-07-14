@@ -18,6 +18,6 @@
 
 ## Scrabble Animation
 * [ScrollTrigger](https://greensock.com/scrolltrigger/)
-    * [GSAPのスクロールアニメーションライブラリ「ScrollTrigger」入門
-](https://qiita.com/k_watanabe_51/items/264542b564187d95a3e4)
     * [GitHub](https://github.com/greensock/GSAP)
+        * [GSAPのスクロールアニメーションライブラリ「ScrollTrigger」入門
+](https://qiita.com/k_watanabe_51/items/264542b564187d95a3e4)
