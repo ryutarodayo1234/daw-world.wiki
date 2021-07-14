@@ -5,7 +5,7 @@
 > * タブレット：600px`min-width : 600px`
 > * PC：1,025px`min-width : 1025px`
 
-## SVGアニメーション
+## SVG Animation
 * [vivus.js](https://github.com/maxwellito/vivus)
     * [DEMO Site](http://maxwellito.github.io/vivus/)
     * [Vivus Instant](https://maxwellito.github.io/vivus-instant/)
@@ -15,3 +15,9 @@
 * [Rellax.js](https://github.com/dixonandmoe/rellax)
     * [DEMO Site](https://dixonandmoe.com/rellax/)
         * [【パララックスとは？】 Rellax.jsの使い方！](https://paralux.co.jp/blog/143)
+
+### Scrabble Animation
+* [ScrollTrigger](https://greensock.com/scrolltrigger/)
+    * [GSAPのスクロールアニメーションライブラリ「ScrollTrigger」入門
+](https://qiita.com/k_watanabe_51/items/264542b564187d95a3e4)
+    * [GitHub](https://github.com/greensock/GSAP)
