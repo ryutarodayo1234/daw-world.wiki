@@ -42,6 +42,6 @@
 * musics
     * mid
     * wav
-        * cmaj-scake.wav
+        * cmaj-scale.wav
 
 * search.html
