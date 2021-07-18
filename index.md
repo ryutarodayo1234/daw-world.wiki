@@ -18,6 +18,10 @@
 
 ## Scrabble Animation
 * [ScrollTrigger](https://greensock.com/scrolltrigger/)
+    * [CSSPlugin](https://greensock.com/docs/v3/GSAP/CorePlugins/CSSPlugin)
+    * [Eases](https://greensock.com/docs/v3/Eases)
+    * [Staggers](https://greensock.com/docs/v3/Staggers)
+    * [TimeLine](https://greensock.com/docs/v3/GSAP/gsap.timeline())
     * [GitHub](https://github.com/greensock/GSAP)
         * [GSAPのスクロールアニメーションライブラリ「ScrollTrigger」入門
 ](https://qiita.com/k_watanabe_51/items/264542b564187d95a3e4)
