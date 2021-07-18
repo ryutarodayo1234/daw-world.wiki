@@ -22,6 +22,8 @@
     * [Eases](https://greensock.com/docs/v3/Eases)
     * [Staggers](https://greensock.com/docs/v3/Staggers)
     * [TimeLine](https://greensock.com/docs/v3/GSAP/gsap.timeline())
+    * [matchMedia](https://greensock.com/docs/v3/Plugins/ScrollTrigger/static.matchMedia())
     * [GitHub](https://github.com/greensock/GSAP)
         * [GSAPのスクロールアニメーションライブラリ「ScrollTrigger」入門
 ](https://qiita.com/k_watanabe_51/items/264542b564187d95a3e4)
+        * [GSAPのScrollTrigger.jsを使ったスクロールアニメーションを実装する方法](https://yumegori.com/gsap-scrolltrigger)
