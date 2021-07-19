@@ -33,3 +33,5 @@ Welcome to the daw-world wiki!
 
 ## 卒業制作
 2021年04月 〜 2022年2月
+
+* [展示について](https://github.com/ryutaro1234/daw-world/wiki/exhibition)
