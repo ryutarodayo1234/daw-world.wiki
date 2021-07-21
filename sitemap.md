@@ -2,7 +2,7 @@
 
 * about.html
 * contents
-    * [basic.html](https://github.com/ryutaro1234/daw-world/wiki/basic)
+    * [~basic.html~](https://github.com/ryutaro1234/daw-world/wiki/basic)
     * bass.html
     * brasses.html
     * [composition.html](https://github.com/ryutaro1234/daw-world/wiki/composition)
@@ -18,9 +18,9 @@
 * css
     * [sanitize.css](https://github.com/ryutaro1234/daw-world/wiki/reset-css)
     * basic.css
-    * [fade.css](https://github.com/ryutaro1234/daw-world/wiki/fade)
+    * [~fade.css~](https://github.com/ryutaro1234/daw-world/wiki/fade)
     * [hamburger.css](https://github.com/ryutaro1234/daw-world/wiki/hamburger)
-    * shape.css
+    * ~shape.css~
     * style.css
 
 * images
@@ -32,12 +32,12 @@
 
 * js
     * basic.js
-    * [fade.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
+    * [~fade.js~](https://github.com/ryutaro1234/daw-world/wiki/fade)
     * [hamburger.js](https://github.com/ryutaro1234/daw-world/wiki/hamburger)
     * my-rellax.js
     * my-vivus.js
-    * rellax.min.js
-    * slide-width.js
+    * ~rellax.min.js~
+    * ~slide-width.js~
 
 * musics
     * mid
