@@ -1,20 +1,7 @@
 ## コンテンツ
 
-## [基本](https://github.com/ryutaro1234/daw-world/wiki/basic)
-* 音名表記
-    * 音名とは
-    * CDEFGABC
-
-* 階名とメジャースケール
-    * 未定
-
-* 音楽の3大要素
-    * メロディ
-    * コード進行
-    * リズム
-
-
-## [作曲](https://github.com/ryutaro1234/daw-world/wiki/composition)
+### [基本](https://github.com/ryutaro1234/daw-world/wiki/basic)
+### [作曲](https://github.com/ryutaro1234/daw-world/wiki/composition)
 * メロディ
     * 緊張と緩和
     * 2音でメロディ生成
@@ -31,11 +18,11 @@
     * 表拍と裏拍
 
 
-## ピアノ
-## ベース
-## ギター
-## ドラム
-## ストリングス
-## ブラス
-## ミキシング
-## マスタリング
+### ピアノ
+### ベース
+### ギター
+### ドラム
+### ストリングス
+### ブラス
+### ミキシング
+### マスタリング
