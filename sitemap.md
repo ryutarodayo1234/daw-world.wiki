@@ -32,7 +32,7 @@
 
 * js
     * basic.js
-    * [~fade.js~](https://github.com/ryutaro1234/daw-world/wiki/fade)
+    * [~fade.js~main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
     * [hamburger.js](https://github.com/ryutaro1234/daw-world/wiki/hamburger)
     * my-rellax.js
     * my-vivus.js
