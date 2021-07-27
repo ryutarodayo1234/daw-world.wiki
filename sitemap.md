@@ -34,13 +34,13 @@
     * style.css
     * toppage.css
 
-* engineering.html　←追加予定
+* engineering.html ←追加予定
 
 * [index.html](https://github.com/ryutaro1234/daw-world/wiki/index)
 
 * js
     * basic.js
-    * [~fade.js~](https://github.com/ryutaro1234/daw-world/wiki/fade)↓名称変更
+    * [~fade.js~](https://github.com/ryutaro1234/daw-world/wiki/fade) ↓名称変更
     * [main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
     * [hamburger.js](https://github.com/ryutaro1234/daw-world/wiki/hamburger)
     * my-rellax.js
