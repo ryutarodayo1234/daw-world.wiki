@@ -3,6 +3,7 @@
 * about.html
 * arrangement.html
 * [composition.html](https://github.com/ryutaro1234/daw-world/wiki/composition)
+
 * contents
     * [~basic.html~](https://github.com/ryutaro1234/daw-world/wiki/basic)　↓移動
     * [basic](https://github.com/ryutaro1234/daw-world/wiki/basic)　
@@ -11,7 +12,7 @@
         * scale.html
     * bass
     * brasses
-    * [~composition.html~](https://github.com/ryutaro1234/daw-world/wiki/composition)　直下に移動
+    * [~composition.html~](https://github.com/ryutaro1234/daw-world/wiki/composition)　↑直下に移動
     * drums
     * grand-piano
     * guitar
@@ -33,7 +34,7 @@
     * style.css
     * toppage.css
 
-* engineering　←追加予定
+* engineering.html　←追加予定
 
 * [index.html](https://github.com/ryutaro1234/daw-world/wiki/index)
 
@@ -44,7 +45,7 @@
     * [hamburger.js](https://github.com/ryutaro1234/daw-world/wiki/hamburger)
     * my-rellax.js
     * my-vivus.js
-    * ~rellax.min.js~　CDN
+    * ~rellax.min.js~ CDNで読み込み
     * ~slide-width.js~ 削除
 
 * [result.html](https://github.com/ryutaro1234/daw-world/wiki/result)
