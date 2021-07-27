@@ -5,7 +5,7 @@
 * [composition.html](https://github.com/ryutaro1234/daw-world/wiki/composition)
 * contents
     * [~basic.html~](https://github.com/ryutaro1234/daw-world/wiki/basic)　↓移動
-    * {basic](https://github.com/ryutaro1234/daw-world/wiki/basic)　
+    * [basic](https://github.com/ryutaro1234/daw-world/wiki/basic)　
         * 3elements.html
         * notes-name.html
         * scale.html
