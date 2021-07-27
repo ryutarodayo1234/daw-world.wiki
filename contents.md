@@ -3,7 +3,7 @@
 ## [基本](https://github.com/ryutaro1234/daw-world/wiki/basic)
 * 音名表記
     * 音名とは
-    * CDEFGAB
+    * CDEFGABC
 
 * 階名とメジャースケール
     * 未定
