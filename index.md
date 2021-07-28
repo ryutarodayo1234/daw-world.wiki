@@ -7,7 +7,7 @@
 
 ## Browser
 [Browser Market Share Japan](https://gs.statcounter.com/browser-market-share/all/japan)
-* 対応
+* 推奨
     * Google Chrome
     * Safari
 
