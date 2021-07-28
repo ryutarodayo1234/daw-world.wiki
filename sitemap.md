@@ -42,7 +42,7 @@
     * basic.js
     * [~fade.js~](https://github.com/ryutaro1234/daw-world/wiki/fade) ↓名称変更
     * [main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
-    * [hamburger.js](https://github.com/ryutaro1234/daw-world/wiki/hamburger)
+    * [~hamburger.js~](https://github.com/ryutaro1234/daw-world/wiki/hamburger) ↑main/js内に記述
     * my-rellax.js
     * my-vivus.js
     * ~rellax.min.js~ CDNで読み込み
