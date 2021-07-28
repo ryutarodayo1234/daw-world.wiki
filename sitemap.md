@@ -25,7 +25,7 @@
 * css
     * about.css
     * basic.css
-    * [~fade.css~](https://github.com/ryutaro1234/daw-world/wiki/fade)　style.cssにまとめ、削除
+    * ~fade.css~ style.cssにまとめ、削除
     * ~hamburger.css~ style.cssにまとめ、削除
     * result.css
     * [sanitize.css](https://github.com/ryutaro1234/daw-world/wiki/reset-css)
@@ -40,7 +40,7 @@
 
 * js
     * basic.js
-    * [~fade.js~](https://github.com/ryutaro1234/daw-world/wiki/fade) ↓名称変更
+    * ~fade.js~ ↓名称変更
     * [main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
     * ~hamburger.js~ ↑main.jsにまとめ、削除
     * my-rellax.js
