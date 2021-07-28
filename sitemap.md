@@ -26,7 +26,7 @@
     * about.css
     * basic.css
     * [~fade.css~](https://github.com/ryutaro1234/daw-world/wiki/fade)　style.cssにまとめ、削除
-    * [hamburger.css](https://github.com/ryutaro1234/daw-world/wiki/hamburger)
+    * ~hamburger.css~ style.cssにまとめ、削除
     * result.css
     * [sanitize.css](https://github.com/ryutaro1234/daw-world/wiki/reset-css)
     * search.css
@@ -42,7 +42,7 @@
     * basic.js
     * [~fade.js~](https://github.com/ryutaro1234/daw-world/wiki/fade) ↓名称変更
     * [main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
-    * [~hamburger.js~](https://github.com/ryutaro1234/daw-world/wiki/hamburger) ↑main/js内に記述
+    * ~hamburger.js~ ↑main.jsにまとめ、削除
     * my-rellax.js
     * my-vivus.js
     * ~rellax.min.js~ CDNで読み込み
