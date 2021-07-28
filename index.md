@@ -5,6 +5,14 @@
 > * タブレット：600px`min-width : 600px`
 > * PC：1,025px`min-width : 1025px`
 
+## Browser
+[Browser Market Share Japan](https://gs.statcounter.com/browser-market-share/all/japan)
+* 対応
+　　　　* Google Chrome
+　　　　* Safari
+
+
+
 ## SVG Animation
 * [vivus.js](https://github.com/maxwellito/vivus)
     * [DEMO Site](http://maxwellito.github.io/vivus/)
