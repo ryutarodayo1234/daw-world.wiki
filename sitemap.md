@@ -31,7 +31,7 @@
     * [sanitize.css](https://github.com/ryutaro1234/daw-world/wiki/reset-css)
     * search.css
     * ~shape.css~　削除
-    * style.css
+    * [style.css](https://github.com/ryutaro1234/daw-world/wiki/style)
     * toppage.css
 
 * engineering.html ←追加予定
