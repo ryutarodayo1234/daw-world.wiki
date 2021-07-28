@@ -24,7 +24,8 @@
 * [DEMO Site](https://dixonandmoe.com/rellax/)
 　　　　* [【パララックスとは？】 Rellax.jsの使い方！](https://paralux.co.jp/blog/143)
 
-## ~Scrabble Animation~ 現在未使用
+## ~Scrabble Animation~
+### 現在使用していません。
 [ScrollTrigger](https://greensock.com/scrolltrigger/)
 * [CSSPlugin](https://greensock.com/docs/v3/GSAP/CorePlugins/CSSPlugin)
 * [Eases](https://greensock.com/docs/v3/Eases)
