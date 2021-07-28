@@ -14,7 +14,7 @@
     * [vivid green](https://www.colordic.org/colorsample/6295) `#7affbc`
     * [light blue](https://www.colordic.org/colorsample/7affff) `#7affff`
     * [vivid blue](https://www.colordic.org/colorsample/6293) `#7abcff`
-    * [blue](https://www.colordic.org/colorsample/6184) `#4c4cff`
+    * [blue](https://www.colordic.org/colorsample/6184) `#4c4cff` `rgba(76,76,255,.2)`
     * [purple](https://www.colordic.org/colorsample/bc7aff) `#bc7aff`
     * [light pink](https://www.colordic.org/colorsample/ff7aff) `#ff7aff`
     * [pink](https://www.colordic.org/colorsample/ff7abc) `#ff7abc`
