@@ -43,8 +43,8 @@
     * ~fade.js~ ↓名称変更
     * [main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
     * ~hamburger.js~ ↑main.jsにまとめ、削除
-    * my-rellax.js
-    * my-vivus.js
+    * [my-rellax.js](https://github.com/ryutaro1234/daw-world/wiki/parallax)
+    * [my-vivus.js](https://github.com/ryutaro1234/daw-world/wiki/svg-animation)
     * ~rellax.min.js~ CDNで読み込み
     * ~slide-width.js~ 削除
 
