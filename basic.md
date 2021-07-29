@@ -9,7 +9,11 @@
 
 ## スケール
 ### 全音と半音
+https://youtu.be/F62fXt7rKt8
+
 ### メジャースケール
+https://youtu.be/UbNFXGqbE70
+
 ### ナチュラルマイナースケール
 ### 平行調と同主調
 
