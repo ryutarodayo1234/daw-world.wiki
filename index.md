@@ -19,11 +19,6 @@
 * [Vivus Instant](https://maxwellito.github.io/vivus-instant/)
     * [Vivus.jsで絵描き風のSVGアニメーションをする](https://www.evoworx.co.jp/blog/animating-svg-with-vivus-js/)
 
-## Parallax
-[Rellax.js](https://github.com/dixonandmoe/rellax)
-* [DEMO Site](https://dixonandmoe.com/rellax/)
-    * [【パララックスとは？】 Rellax.jsの使い方！](https://paralux.co.jp/blog/143)
-
 ## ~Scrabble Animation~
 ### 現在使用していません。
 [ScrollTrigger](https://greensock.com/scrolltrigger/)
