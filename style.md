@@ -3,7 +3,7 @@
 
 ### FadeEffect
 * [~ロード時やスクロール時にふわっと表示させるjQuery~](https://illbenet.jp/view/js-scroll_fade)
-* [JavaScriptでフェードインをする方法を現役エンジニアが解説【初心者向け】](https://techacademy.jp/magazine/27860)
-
+* [~JavaScriptでフェードインをする方法を現役エンジニアが解説【初心者向け】~](https://techacademy.jp/magazine/27860)
+* [海外のウェブサイトでよくみる「要素が画面内に入ったらふわっとフェードインするあれ」の実装方法](https://imasashi.net/element-fadein.html)
 ### Glassmorphism
 * [Glassmorphism CSS Generator](https://glassmorphism.com/)
