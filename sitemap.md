@@ -1,18 +1,18 @@
-## ページごとの資料など
+## Reference
 
 * about.html
 * arrangement.html
 * [composition.html](https://github.com/ryutaro1234/daw-world/wiki/composition)
 
 * contents
-    * [~basic.html~](https://github.com/ryutaro1234/daw-world/wiki/basic)　↓移動
+    * [~basic.html~](https://github.com/ryutaro1234/daw-world/wiki/basic)　↓Moved and splitted.
     * [basic](https://github.com/ryutaro1234/daw-world/wiki/basic)　
         * 3elements.html
         * notes-name.html
         * scale.html
     * bass
     * brasses
-    * [~composition.html~](https://github.com/ryutaro1234/daw-world/wiki/composition)　↑直下に移動
+    * [~composition.html~](https://github.com/ryutaro1234/daw-world/wiki/composition)　Moved to ../
     * drums
     * grand-piano
     * guitar
@@ -20,33 +20,33 @@
     * mastering
     * strings
 
-* ~contents.html~　削除
+* ~contents.html~　Deleted.
 
 * css
     * about.css
     * basic.css
-    * ~fade.css~ style.cssにまとめ、削除
-    * ~hamburger.css~ style.cssにまとめ、削除
+    * ~fade.css~ Added to style.css and deleted.
+    * ~hamburger.css~ Added to style.css and deleted.
     * result.css
     * [sanitize.css](https://github.com/ryutaro1234/daw-world/wiki/reset-css)
     * search.css
-    * ~shape.css~　削除
+    * ~shape.css~ Deleted.
     * [style.css](https://github.com/ryutaro1234/daw-world/wiki/style)
     * toppage.css
 
-* engineering.html ←追加予定
+* engineering.html ←Scheduled to be added.
 
 * [index.html](https://github.com/ryutaro1234/daw-world/wiki/index)
 
 * js
     * basic.js
-    * ~fade.js~ ↓名称変更
+    * ~fade.js~ Added to main.js and deleted.
     * [main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
-    * ~hamburger.js~ ↑main.jsにまとめ、削除
+    * ~hamburger.js~ Added to main.js and deleted.
     * [my-rellax.js](https://github.com/ryutaro1234/daw-world/wiki/parallax)
     * [my-vivus.js](https://github.com/ryutaro1234/daw-world/wiki/svg-animation)
-    * ~rellax.min.js~ CDNで読み込み
-    * ~slide-width.js~ 削除
+    * ~rellax.min.js~ Loading with CDN. Deleted.
+    * ~slide-width.js~ Deleted
 
 * [result.html](https://github.com/ryutaro1234/daw-world/wiki/result)
 
