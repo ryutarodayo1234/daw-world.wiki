@@ -1,26 +1,26 @@
-## [基本](https://github.com/ryutaro1234/daw-world/wiki/basic)
+## [Basic edition](https://github.com/ryutaro1234/daw-world/wiki/basic)
 
-## メロディ
+## Melody
 * 緊張と緩和
 * 2音でメロディ生成
 * 音を足してみよう
 
-## コード進行
+## Chord progression
 * メジャーコードとマイナーコード
 * コードの種類
 * トニック、ドミナント、サブドミナント
 * コード進行
 * メロディにコードをつけてみよう
 
-## リズム
+## Rhythm
 * 表拍と裏拍
 * リズムをつけてみよう
 
-## ピアノ
-## ベース
-## ギター
-## ドラム
-## ストリングス
-## ブラス
-## ミキシング
-## マスタリング
+## Piano
+## Bass
+## Guitar
+## Drums
+## Strings
+## Horns
+## mixing
+## Mastering
