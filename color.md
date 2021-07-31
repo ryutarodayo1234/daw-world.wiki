@@ -23,8 +23,8 @@
 * [flash](https://www.colordic.org/colorsample/7010)
     * [yello](https://www.colordic.org/colorsample/ffff7f) `#ffff7f`
 
-### 参考
+### Reference
 * [WEB色見本](https://www.colordic.org/)
 
 ## box-shadow
-* black `box-shadow: 4px 4px 3px rgba(0,0,0,.2);`
+* black `box-shadow: 4px 4px 18px rgba(0,0,0,.2);`
