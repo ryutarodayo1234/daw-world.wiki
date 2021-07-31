@@ -10,9 +10,9 @@ Welcome to the daw-world wiki!
 
 
 
-## 参考
+## Reference
 
-### Webサイト
+### WebSite
 * [sleepfreaks](https://sleepfreaks-dtm.com)
 * [カンタン・オーケストレーション](http://blog.livedoor.jp/easy_orch/)
 * YouTube
@@ -27,12 +27,12 @@ Welcome to the daw-world wiki!
 * [Can I use……](https://caniuse.com/)
 
 
-### 書籍
+### Books
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
 * [実践コード・ワーク 完全版 アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
 
 
-## 卒業制作
-2021年04月 〜 2022年2月
+## GraduationArtwork
+April, 2021 〜 February, 2022
 
-* [展示について](https://github.com/ryutaro1234/daw-world/wiki/exhibition)
+* [How to exhibition](https://github.com/ryutaro1234/daw-world/wiki/exhibition)
