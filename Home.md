@@ -33,6 +33,6 @@ Welcome to the daw-world wiki!
 
 
 ## GraduationArtwork
-April, 2021 〜 February, 2022
+April, 2021 to February, 2022
 
 * [How to exhibition](https://github.com/ryutaro1234/daw-world/wiki/exhibition)
