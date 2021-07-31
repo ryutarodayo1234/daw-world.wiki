@@ -30,3 +30,4 @@
 
 * [result.html](https://github.com/ryutaro1234/daw-world/wiki/result)
 * [search.html](https://github.com/ryutaro1234/daw-world/wiki/result)
+* sitemap.xml
