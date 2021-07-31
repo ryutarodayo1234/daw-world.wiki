@@ -9,10 +9,10 @@
 
 ## Scale
 ### Whole and SemiTones
-https://youtu.be/F62fXt7rKt8
+[誰でもわかるコード進行講座 part2「インターバルとスケール」（ドレミファソラシドという音階の分析、メジャースケールについて解説します）](https://youtu.be/F62fXt7rKt8)
 
 ### Major cale
-https://youtu.be/UbNFXGqbE70
+[誰でもわかるコード進行講座 part2「インターバルとスケール」（ドレミファソラシドという音階の分析、メジャースケールについて解説します）](https://youtu.be/UbNFXGqbE70)
 
 ### Minor scale
 ### Parallel and same key
