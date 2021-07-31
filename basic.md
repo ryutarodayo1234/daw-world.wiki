@@ -27,7 +27,7 @@
 
 ***
 
-### Minor scale
+### Natural minor scale
 ### Parallel and same key
 
 
