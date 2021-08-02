@@ -18,7 +18,7 @@
     * [purple](https://www.colordic.org/colorsample/bc7aff) `#bc7aff` `rgba(188,122,255,.2)`
     * [light purple](https://www.colordic.org/colorsample/d9b3ff) `#d9b3ff`
     * [light pink](https://www.colordic.org/colorsample/ff7aff) `#ff7aff`
-    * [pink](https://www.colordic.org/colorsample/ff7abc) `#ff7abc`
+    * [pink](https://www.colordic.org/colorsample/ff7abc) `#ff7abc` `rgba(255,122,188,.2)`
     * [light red](https://www.colordic.org/colorsample/ff7a7a) `#ff7a7a`
 
 * [flash](https://www.colordic.org/colorsample/7010)
