@@ -9,7 +9,7 @@
     * [orange](https://www.colordic.org/colorsample/ffbc7a) `#ffbc7a`
     * [~light yellow~](https://www.colordic.org/colorsample/ffff7a) `#ffff7a`
     * [gold](https://www.colordic.org/colorsample/5005) `#d7c447`
-    * [light green](https://www.colordic.org/colorsample/bcff7a) `#bcff7a`
+    * [light green](https://www.colordic.org/colorsample/bcff7a) `#bcff7a` `rgba(188,255,122,.2)`
     * [vivid green](https://www.colordic.org/colorsample/7aff7a) `#7aff7a`
     * [vivid green](https://www.colordic.org/colorsample/6295) `#7affbc`
     * [light blue](https://www.colordic.org/colorsample/7affff) `#7affff`
