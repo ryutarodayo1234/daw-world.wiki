@@ -23,7 +23,7 @@
 ](https://qiita.com/k_watanabe_51/items/264542b564187d95a3e4)
     * [GSAPのScrollTrigger.jsを使ったスクロールアニメーションを実装する方法](https://yumegori.com/gsap-scrolltrigger)
 
-### footer WavesAnimation
+## footer WavesAnimation
 * [SVGとanimationで滑らかな動きの波っぽいやつ](http://kachibito.net/css/simple-css-waves-with-svg)
 
 ## BreadCrumb
