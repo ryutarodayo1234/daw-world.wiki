@@ -7,9 +7,8 @@
 
 ## Browser
 [Browser Market Share Japan](https://gs.statcounter.com/browser-market-share/all/japan)
-* 推奨
-    * Google Chrome
-    * Safari
+* Google Chrome
+* Safari
 
 ## ~Scrabble Animation~
 ### Don't use now
