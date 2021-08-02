@@ -24,7 +24,7 @@
     * [GSAPのScrollTrigger.jsを使ったスクロールアニメーションを実装する方法](https://yumegori.com/gsap-scrolltrigger)
 
 ## footer WavesAnimation
-* [SVGとanimationで滑らかな動きの波っぽいやつ](http://kachibito.net/css/simple-css-waves-with-svg)
+[SVGとanimationで滑らかな動きの波っぽいやつ](http://kachibito.net/css/simple-css-waves-with-svg)
 
 ## BreadCrumb
 [パンくずリストとは？作り方とCSSデザインサンプル12選](https://saruwakakun.com/html-css/basic/breadcrumb)
