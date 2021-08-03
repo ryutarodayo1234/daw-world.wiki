@@ -8,6 +8,3 @@
 
 ### Glassmorphism
 * [Glassmorphism CSS Generator](https://glassmorphism.com/)
-
-### BounceEffects
-* [bounce.js](http://bouncejs.com/)
