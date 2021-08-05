@@ -20,7 +20,7 @@
     * [pink](https://www.colordic.org/colorsample/ff7abc) `#ff7abc` `rgba(255,122,188,.2)`
     * [light red](https://www.colordic.org/colorsample/ff7a7a) `#ff7a7a` `rgba(255,122,122,.2)`
 
-* [flash](https://www.colordic.org/colorsample/7010)
+* flash
     * [yello](https://www.colordic.org/colorsample/ffff7f) `#ffff7f`
 
 ### Reference
