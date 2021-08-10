@@ -8,3 +8,6 @@
 
 ### Glassmorphism
 * [Glassmorphism CSS Generator](https://glassmorphism.com/)
+
+### BackgroundShapes
+* [簡単CSSアニメーション＆デザイン20選（ソースコードと解説付き）](https://baigie.me/officialblog/2021/02/25/css-tips-1/)
