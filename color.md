@@ -11,7 +11,7 @@
     * [light green](https://www.colordic.org/colorsample/bcff7a) `#bcff7a;` `rgba(188,255,122,.2);`
     * [vivid green](https://www.colordic.org/colorsample/7aff7a) `#7aff7a;`
     * [pastel green](https://www.colordic.org/colorsample/6295) `#7affbc;`
-    * [dark green](https://www.colordic.org/colorsample/6ee66e) `6ee66e;`
+    * [dark green](https://www.colordic.org/colorsample/6ee66e) `#6ee66e;`
     * [light blue](https://www.colordic.org/colorsample/7affff) `#7affff;`
     * [vivid blue](https://www.colordic.org/colorsample/6293) `#7abcff;`
     * [blue](https://www.colordic.org/colorsample/6184) `#4c4cff;` `rgba(76,76,255,.2);`
