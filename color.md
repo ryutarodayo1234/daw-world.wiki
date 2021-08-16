@@ -7,18 +7,37 @@
 
 * accent
     * [orange](https://www.colordic.org/colorsample/ffbc7a) `#ffbc7a;` `rgba(255,188,122,.2);`
+
+***
+
     * [gold](https://www.colordic.org/colorsample/5005) `#d7c447;`
+
+***
+
     * [light green](https://www.colordic.org/colorsample/bcff7a) `#bcff7a;` `rgba(188,255,122,.2);`
     * [vivid green](https://www.colordic.org/colorsample/7aff7a) `#7aff7a;`
     * [pastel green](https://www.colordic.org/colorsample/6295) `#7affbc;`
     * [dark green](https://www.colordic.org/colorsample/6ee66e) `#6ee66e;`
+
+***
+
     * [light blue](https://www.colordic.org/colorsample/7affff) `#7affff;`
     * [vivid blue](https://www.colordic.org/colorsample/6293) `#7abcff;`
     * [blue](https://www.colordic.org/colorsample/6184) `#4c4cff;` `rgba(76,76,255,.2);`
+    * [blue border](https://www.colordic.org/colorsample/3636b3) `#3636b3` `rgba(54,54,179,.2);`
+
+***
+
     * [purple](https://www.colordic.org/colorsample/bc7aff) `#bc7aff;` `rgba(188,122,255,.2);`
     * [light purple](https://www.colordic.org/colorsample/d9b3ff) `#d9b3ff;`
+
+***
+
     * [light pink](https://www.colordic.org/colorsample/ff7aff) `#ff7aff;`
     * [pink](https://www.colordic.org/colorsample/ff7abc) `#ff7abc;` `rgba(255,122,188,.2);`
+
+***
+
     * [light red](https://www.colordic.org/colorsample/ff7a7a) `#ff7a7a;` `rgba(255,122,122,.2);`
 
 * flash
