@@ -32,6 +32,7 @@ Welcome to the daw-world wiki!
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
 * [実践コード・ワーク 完全版 アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
 
+## Web
 ### CustomDomain
 * https://www.onamae.com
 
@@ -39,4 +40,4 @@ Welcome to the daw-world wiki!
 April, 2021 to February, 2022
 
 * [How to exhibition](https://github.com/ryutaro1234/daw-world/wiki/exhibition)
-* [Process *JP ONLY](https://ryutaro1234.github.io/graduation-artwork.zotan2021/)
+* [Process](https://ryutaro1234.github.io/graduation-artwork.zotan2021/) *JP ONLY
