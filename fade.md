@@ -7,5 +7,8 @@
 * [~JavaScriptでフェードインをする方法を現役エンジニアが解説【初心者向け】~](https://techacademy.jp/magazine/27860)
 * [ウィンドウをスクロールすると下からふわっとコンテンツがフェードインする実装](https://recooord.org/fadein-window-scroll/)
 
+### SmoothScroll
+* [jQueryでスムーススクロールを実装する方法【初心者向け】現役エンジニアが解説](https://techacademy.jp/magazine/9532)
+
 ### ScrollEffect
 * [スクロールに合わせて背景を動かすJavaScript](https://q-az.net/scroll-background/)
