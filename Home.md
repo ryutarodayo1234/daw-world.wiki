@@ -39,3 +39,4 @@ Welcome to the daw-world wiki!
 April, 2021 to February, 2022
 
 * [How to exhibition](https://github.com/ryutaro1234/daw-world/wiki/exhibition)
+* [Process *JP ONLY](https://ryutaro1234.github.io/graduation-artwork.zotan2021/)
