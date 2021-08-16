@@ -15,4 +15,3 @@
 
 ### Parallax
 * [【jQuery】画面領域に入ると背景画像を固定してスクロールさせる方法を教えていただけないでしょうか](https://teratail.com/questions/269905)
-* []()
