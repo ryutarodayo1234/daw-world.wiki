@@ -24,7 +24,7 @@
     * [light blue](https://www.colordic.org/colorsample/7affff) `#7affff;`
     * [vivid blue](https://www.colordic.org/colorsample/6293) `#7abcff;`
     * [blue](https://www.colordic.org/colorsample/6184) `#4c4cff;` `rgba(76,76,255,.2);`
-    * [blue border](https://www.colordic.org/colorsample/3636b3) `#3636b3` `rgba(54,54,179,.2);`
+    * [blue border](https://www.colordic.org/colorsample/3636b3) `#3636b3;` `rgba(54,54,179,.2);`
 
     ***
 
