@@ -32,7 +32,7 @@ Welcome to the daw-world wiki!
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
 * [実践コード・ワーク 完全版 アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
 
-## Web
+## Another
 ### CustomDomain
 * https://www.onamae.com
 
