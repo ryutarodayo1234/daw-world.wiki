@@ -5,7 +5,7 @@ Welcome to the daw-world wiki!
 * [SiteMap](https://github.com/ryutaro1234/daw-world/wiki/sitemap)
 * [Contens](https://github.com/ryutaro1234/daw-world/wiki/contents)
 * [Color](https://github.com/ryutaro1234/daw-world/wiki/color)
-* [ResetCSS](https://github.com/ryutaro1234/daw-world/wiki/reset)
+* [ResetCSS](https://github.com/ryutaro1234/daw-world/wiki/reset-css)
 
 
 
