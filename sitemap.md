@@ -14,7 +14,6 @@
     * about.css
     * basic.css
     * result.css
-    * [sanitize.css](https://github.com/ryutaro1234/daw-world/wiki/reset-css)
     * search.css
     * [style.css](https://github.com/ryutaro1234/daw-world/wiki/style)
     * toppage.css
