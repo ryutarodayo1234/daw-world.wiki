@@ -21,7 +21,6 @@
     * about.js
     * basic.js
     * [main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
-    * [my-rellax.js](https://github.com/ryutaro1234/daw-world/wiki/parallax)
     * [my-vivus.js](https://github.com/ryutaro1234/daw-world/wiki/svg-animation)
 
 * [result.html](https://github.com/ryutaro1234/daw-world/wiki/result)
