@@ -7,4 +7,4 @@
 
 ### color
 * main
-    * [red](https://www.colordic.org/colorsample/6204) `#ff5656`
+    * [red](https://www.colordic.org/colorsample/6204) `#ff5656;`
