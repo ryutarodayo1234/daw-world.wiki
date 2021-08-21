@@ -6,3 +6,5 @@
 * gray `#eee;` `#333;` `#222;`
 
 ### color
+* main
+    * [red](https://www.colordic.org/colorsample/6204) `#ff5656`
