@@ -1,4 +1,4 @@
-## [Basic edition](https://github.com/ryutaro1234/daw-world/wiki/basic)
+## [Basic](https://github.com/ryutaro1234/daw-world/wiki/basic)
 
 ## Melody
 * 緊張と緩和
@@ -19,7 +19,7 @@
 ## Piano
 ## Bass
 ## Guitar
-## Drums
+## [Drums](https://github.com/ryutaro1234/daw-world/wiki/drums)
 ## Strings
 ## Horns
 ## mixing
