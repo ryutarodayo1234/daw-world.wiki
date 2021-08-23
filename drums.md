@@ -5,6 +5,12 @@
 * [light yellow](https://www.colordic.org/colorsample/fafae1) `#fafae1;`
 * gray `#eee;` `#333;` `#222;`
 
-### color
-* main
-    * [red](https://www.colordic.org/colorsample/6204) `#ff5656;`
+### BasicInformation
+
+### DoubleStroke
+* シユウの作曲・DTM講座 - YouTube
+    * [ドラムパートはたった1つのワザを知るだけで無限に作れるよ【DTM・打ち込み講座】](https://youtu.be/jLKk0PsEVHI)
+
+### Pattern
+* サッキー/Sakky - YouTube
+    * [【DTM】作曲初心者が最初に覚えておきたい定番ドラムパターン10選！](https://youtu.be/_YgCsGy_rHA)
