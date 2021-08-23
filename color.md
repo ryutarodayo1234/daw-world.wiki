@@ -44,15 +44,12 @@
 * flash
     * [yello](https://www.colordic.org/colorsample/ffff7f) `#ffff7f;`
 
-### Drums
+## Drums
 * [yello](https://www.colordic.org/colorsample/ffff33) `#ffff33;`
 * [orange](https://www.colordic.org/colorsample/ffaf1a) `#ffaf1a;`
 * [red](https://www.colordic.org/colorsample/6204) `#ff5656;`
 * [yellow](https://www.colordic.org/colorsample/fafae1) `#fafae1;`
 * gray `#eee;` `#333;` `#222;`
-
-### Reference
-* [WEB色見本](https://www.colordic.org/)
 
 ## box-shadow
 * black `box-shadow: 4px 4px 18px rgba(0,0,0,.2);`
