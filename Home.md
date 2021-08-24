@@ -32,9 +32,17 @@ Welcome to the daw-world wiki!
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
 * [実践コード・ワーク 完全版 アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
 
-## Another
-### CustomDomain
-* https://www.onamae.com
+## ResponsivDesign
+[2021年 レスポンシブデザインのブレイクポイントまとめ！](https://daib-log.com/responsive/)
+> SP基準でコーディングする場合
+> * スマートフォン：設定なし（実質599px以下）
+> * タブレット：600px `min-width : 600px`
+> * PC：1,025px `min-width : 1025px`
+
+## Browser
+[Browser Market Share Japan](https://gs.statcounter.com/browser-market-share/all/japan)
+* Google Chrome
+* Safari
 
 ## GraduationArtwork
 April, 2021 to February, 2022
