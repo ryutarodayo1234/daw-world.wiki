@@ -24,6 +24,9 @@ Welcome to the daw-world wiki!
 * [Can I use……](https://caniuse.com/)
 * [125naroom](https://125naroom.com)
 
+### Design 
+* [24インチiMac - Apple(日本)](https://www.apple.com/jp/imac-24/)
+
 
 ### Books
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
