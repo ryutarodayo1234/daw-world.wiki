@@ -33,8 +33,8 @@ Welcome to the daw-world wiki!
 * [実践コード・ワーク 完全版 アレンジ編](https://www.rittor-music.co.jp/product/detail/3119317118/)
 
 ## ResponsivDesign
-* `min-width : 600px` `min-width : 1025px
-[2021年 レスポンシブデザインのブレイクポイントまとめ！](https://daib-log.com/responsive/)
+* `min-width : 600px` `min-width : 1025px`
+* [2021年 レスポンシブデザインのブレイクポイントまとめ！](https://daib-log.com/responsive/)
 > SP基準でコーディングする場合
 > * スマートフォン：設定なし（実質599px以下）
 > * タブレット：600px `min-width : 600px`
