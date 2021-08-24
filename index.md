@@ -1,15 +1,3 @@
-## ResponsivDesign
-[2021年 レスポンシブデザインのブレイクポイントまとめ！](https://daib-log.com/responsive/)
-> SP基準でコーディングする場合
-> * スマートフォン：設定なし（実質599px以下）
-> * タブレット：600px `min-width : 600px`
-> * PC：1,025px `min-width : 1025px`
-
-## Browser
-[Browser Market Share Japan](https://gs.statcounter.com/browser-market-share/all/japan)
-* Google Chrome
-* Safari
-
 ## LoadingAnimation
 * [CSSとJavaScriptでWebページにローディングアニメーションを表示させる方法
 ](https://www.webcreatorbox.com/tech/loading-animation)
