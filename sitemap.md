@@ -5,10 +5,11 @@
 
 * contents
     * [basic.html](https://github.com/ryutaro1234/daw-world/wiki/basic)
-    * [drums.html]()
+    * [drums.html](https://github.com/ryutaro1234/daw-world/wiki/drums)
 
 * css
     * basic.css
+    * drums.css
     * result.css
     * [style.css](https://github.com/ryutaro1234/daw-world/wiki/style)
     * toppage.css
@@ -17,6 +18,7 @@
 
 * js
     * basic.js
+    * drums.js
     * [main.js](https://github.com/ryutaro1234/daw-world/wiki/fade)
     * [my-vivus.js](https://github.com/ryutaro1234/daw-world/wiki/svg-animation)
 
