@@ -25,7 +25,7 @@ Welcome to the daw-world wiki!
 * [125naroom](https://125naroom.com)
 
 ### Design 
-* [24インチiMac - Apple(日本)](https://www.apple.com/jp/imac-24/)
+* [音楽的同位体 可不](http://kaf-u.kamitsubaki.jp/)
 
 
 ### Books
