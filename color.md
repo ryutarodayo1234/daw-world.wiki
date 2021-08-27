@@ -45,7 +45,7 @@
     * [yello](https://www.colordic.org/colorsample/ffff7f) `#ffff7f;`
 
 ## 404 Not Found
-* crimson
+* `crimson`
 
 ## Drums
 * [yello](https://www.colordic.org/colorsample/ffff33) `#ffff33;`
