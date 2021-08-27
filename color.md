@@ -44,6 +44,9 @@
 * flash
     * [yello](https://www.colordic.org/colorsample/ffff7f) `#ffff7f;`
 
+## 404 Not Found
+* crimson
+
 ## Drums
 * [yello](https://www.colordic.org/colorsample/ffff33) `#ffff33;`
 * [orange](https://www.colordic.org/colorsample/ffaf1a) `#ffaf1a;`
