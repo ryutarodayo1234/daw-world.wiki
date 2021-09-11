@@ -3,9 +3,7 @@
 * arrangement.html
 * [composition.html](https://github.com/ryutaro1234/daw-world/wiki/composition)
 
-* contents
-    * [basic.html](https://github.com/ryutaro1234/daw-world/wiki/basic)
-    * [drums.html](https://github.com/ryutaro1234/daw-world/wiki/drums)
+* [contents](https://github.com/ryutaro1234/daw-world/wiki/contents)
 
 * css
     * basic.css
