@@ -1,9 +1,7 @@
 ## [Basic](https://github.com/ryutaro1234/daw-world/wiki/basic)
 
-## Melody
-* 緊張と緩和
-* 2音でメロディ生成
-* 音を足してみよう
+## [Melody](https://github.com/ryutaro1234/daw-world/wiki/Melody)
+
 
 ## ChordProgression
 * メジャーコードとマイナーコード
