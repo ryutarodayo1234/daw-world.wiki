@@ -3,12 +3,7 @@
 ## [Melody](https://github.com/ryutaro1234/daw-world/wiki/Melody)
 
 
-## ChordProgression
-* メジャーコードとマイナーコード
-* コードの種類
-* トニック、ドミナント、サブドミナント
-* コード進行
-* メロディにコードをつけてみよう
+## [ChordProgression](https://github.com/ryutaro1234/daw-world/wiki/ChordProgression)
 
 ## Rhythm
 * 表拍と裏拍
