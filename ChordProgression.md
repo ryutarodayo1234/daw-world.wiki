@@ -6,3 +6,4 @@
 
 ## Refarence
 * [【DTM】音楽やDTMの悩み、私がすべて解決します。 - ミディ / バーチャルトラックメーカー](https://youtu.be/tgiwEbgOUuY)
+* [【DTM】視聴者の楽曲をプロがアドバイス！第3回【視聴者参加型 】 - ミディ / バーチャルトラックメーカー](https://youtu.be/tRZZpLcRnvc)
