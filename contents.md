@@ -12,6 +12,6 @@
 ## Guitar
 ## [Drums](https://github.com/ryutaro1234/daw-world/wiki/drums)
 ## [Strings](https://github.com/ryutaro1234/daw-world/wiki/strings)
-## Horns
+## [Horns](https://github.com/ryutaro1234/daw-world/wiki/horns)
 ## mixing
 ## Mastering
