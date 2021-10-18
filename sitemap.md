@@ -3,12 +3,12 @@
 * arrangement.html
 * arrangement
     * [drums.html](https://github.com/ryutaro1234/daw-world/wiki/drums)
+
+* [composition.html](https://github.com/ryutaro1234/daw-world/wiki/composition)
 * composition
     * [basic.html](https://github.com/ryutaro1234/daw-world/wiki/basic)
     * [chord-progression.html](https://github.com/ryutaro1234/daw-world/wiki/ChordProgression)
     * [melody.html](https://github.com/ryutaro1234/daw-world/wiki/melody)
-
-* [composition.html](https://github.com/ryutaro1234/daw-world/wiki/composition)
 
 * css
     * basic.css
