@@ -3,8 +3,6 @@ Welcome to the daw-world wiki!
 ## [DAW World](https://ryutaro1234.github.io/daw-world/)
 
 * [Contens](https://github.com/ryutaro1234/daw-world/wiki/contents)
-* [Color](https://github.com/ryutaro1234/daw-world/wiki/color)
-
 
 ## Reference
 
