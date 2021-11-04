@@ -10,10 +10,8 @@ Welcome to the daw-world wiki!
 * [sleepfreaks](https://sleepfreaks-dtm.com)
 * [カンタン・オーケストレーション](http://blog.livedoor.jp/easy_orch/)
 * [MUSIC PAL - YAMAHA](https://jp.yamaha.com/services/music_pal/)
-* YouTube
-    * [誰でもわかるコード進行・音楽理論講座](https://youtube.com/playlist?list=PLeHRa-xAEiYRpSdsxpdmr9SQqEw5jw-jX)
-    * [シユウの作曲・DTM講座](https://www.youtube.com/c/シユウの作曲-DTM講座)
-
+* [誰でもわかるコード進行・音楽理論講座 - YouTube](https://youtube.com/playlist?list=PLeHRa-xAEiYRpSdsxpdmr9SQqEw5jw-jX)
+* [シユウの作曲・DTM講座 - YouTube](https://www.youtube.com/c/シユウの作曲-DTM講座)
 * OpenSquareJP 
     * [WebDesign](https://design.kyusan-u.ac.jp/OpenSquareJP/?WebDesign)
     * [Music](https://design.kyusan-u.ac.jp/OpenSquareJP/?Music)
@@ -22,11 +20,10 @@ Welcome to the daw-world wiki!
 * [Can I use……](https://caniuse.com/)
 * [125naroom](https://125naroom.com)
 
-### Design 
+### Design
 * [音楽的同位体 可不](http://kaf-u.kamitsubaki.jp/)
 * [McDonald's Japan](https://www.mcdonalds.co.jp)
 * [お絵かき講座パルミー](https://www.palmie.jp/subscribers_top?page_type=previous)
-
 
 ### Books
 * [実践コード・ワーク 完全版 理論編](https://www.rittor-music.co.jp/product/detail/3119317117/)
