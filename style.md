@@ -8,7 +8,7 @@
 * [Glassmorphism CSS Generator](https://glassmorphism.com/)
 
 ## Neumorphism
-[NeumorphismGenarater](https://neumorphism.io/#55b9f3)
+* [NeumorphismGenarater](https://neumorphism.io/#55b9f3)
 
 ## BackgroundShapes
 * [簡単CSSアニメーション＆デザイン20選（ソースコードと解説付き）](https://baigie.me/officialblog/2021/02/25/css-tips-1/)
