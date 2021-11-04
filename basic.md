@@ -1,4 +1,4 @@
-## Refarence
+## Reference
 * sleepfreaks
     * [音名表記について／音楽理論講座](https://sleepfreaks-dtm.com/music-theory-beginner/about-note/)
     * [階名とメジャースケール／音楽理論講座](https://sleepfreaks-dtm.com/music-theory-beginner/about-scale/)
