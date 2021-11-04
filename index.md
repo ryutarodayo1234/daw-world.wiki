@@ -8,6 +8,3 @@
 
 ## BreadCrumb
 [パンくずリストとは？作り方とCSSデザインサンプル12選](https://saruwakakun.com/html-css/basic/breadcrumb)
-
-## Neuorphism
-[NeuorphismGenarater](https://neumorphism.io/#55b9f3)
