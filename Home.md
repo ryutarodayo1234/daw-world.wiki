@@ -40,9 +40,9 @@ Welcome to the daw-world wiki!
 ## Browser
 
 ### Recommend
-[Browser Market Share Japan](https://gs.statcounter.com/browser-market-share/all/japan)
 * [Google Chrome](https://www.google.co.jp/intl/en/chrome/)
 * [Safari](https://www.apple.com/safari/)
+    >[Browser Market Share Japan](https://gs.statcounter.com/browser-market-share/all/japan)
 
 ## GraduationArtwork
 April, 2021 to February, 2022
